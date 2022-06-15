@@ -4,7 +4,5 @@
   </a>
   <h1 align="center">Blooket Hacks</h1>
 
-  <p align="center">
-    Enjoy!
-  </p>
+  <h3 align="center">Enjoy!</h3>
 </div>
