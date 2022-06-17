@@ -78,7 +78,7 @@ If you have an issue, please report it in the Issues page.
     <b>EveryAnswerCorrect.js</b> - never get an asnwer wrong! Credit to Schoolcheats.<br>
     <b>GetTokensXP.js</b> - get your daily 500 tokens and 300 XP. Credit to Schoolcheats.<br>
     <b>SellDupeBlooks.js</b> - sell all of your suplicate Blooks. Destructive action. Credit to Schoolcheats.<br>
-    <b>SpamBoxes.js</b> - spam open any box. For every one box, wait one second. Credit to Schoolcheats.<br>
+    <b>SpamOpenBoxes.js</b> - spam open any box. This is an insane hack that is different form all other spammers. Credit directly to Gliz.
     <b>SpoofBlooks.js</b> - get EVERY IN-GAME BLOOK! Only to be used on the Blooks page. Credit to @Gooseterv (Github).
     <b>SpoofLobbyBlooks.js</b> - get EVERY IN-GAME BLOOK! Only to be used in the lobby of games, before the game starts. Credit to Schoolcheats.
   </p>
