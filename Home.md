@@ -79,7 +79,6 @@ If you have an issue, please report it in the Issues page.
     <b>GetTokensXP.js</b> - get your daily 500 tokens and 300 XP. Credit to Schoolcheats.<br>
     <b>SellDupeBlooks.js</b> - sell all of your suplicate Blooks. Destructive action. Credit to Schoolcheats.<br>
     <b>SpamOpenBoxes.js</b> - spam open any box. This is an insane hack that is different form all other spammers. Credit directly to Gliz.
-    <b>SpoofBlooks.js</b> - get EVERY IN-GAME BLOOK! Only to be used on the Blooks page. Credit to @Gooseterv (Github).
     <b>SpoofLobbyBlooks.js</b> - get EVERY IN-GAME BLOOK! Only to be used in the lobby of games, before the game starts. Credit to Schoolcheats.
   </p>
   <h3 align="center">Gold Quest</h3>
@@ -105,12 +104,5 @@ If you have an issue, please report it in the Issues page.
     <b>LowerEnemyStats.js</b> - sets enemy's Strength, Charisma, and Wisdom to 0. Credit to Schoolcheats.<br>
     <b>MaxPlayerStats.js</b> - sets player's Strength, Charisma, and Wisdom to 100. Credit to Schoolcheats.<br>
     <b>SetHealth.js</b> - change your health. Credit to @rxzyx (Github).
-  </p>
-  <h3 align="center">Utilites (utils)</h3>
-  <p align="center">
-    <b>ExtendStats.js</b> - adds more figures to your Stats! Credit to @Gooseterv (Github).<br>
-    <b>ExtendSettings.js</b> - adds more settings for you. Credit to @Gooseterv (Github).<br>
-    <b>SeeUserBlooks.js</b> - see a user's Blooks. Credit to @Gooseterv (Github).<br>
-    <b>SeeUserTokens.js</b> - see a user's spendable tokens. Credit to @Gooseterv (Github).
   </p>
 </div>
