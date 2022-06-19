@@ -109,6 +109,8 @@ If you have an issue, please report it in the Issues page.
   <h3 align="center">Utilites (utils)</h3>
   <p align="center">
     <b>ExtendStats.js</b> - adds more figures to your Stats! Credit to @Gooseterv (Github).<br>
-    <b>SeeUserBlooks.js</b> - see a user's Blooks. Credit to @Gooseterv (Github).
+    <b>ExtendSettings.js</b> - adds more settings for you. Credit to @Gooseterv (Github).<br>
+    <b>SeeUserBlooks.js</b> - see a user's Blooks. Credit to @Gooseterv (Github).<br>
+    <b>SeeUserTokens.js</b> - see a user's spendable tokens. Credit to @Gooseterv (Github).
   </p>
 </div>
