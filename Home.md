@@ -83,7 +83,6 @@ If you have an issue, please report it in the Issues page.
   </p>
   <h3 align="center">Gold Quest</h3>
   <p align="center">
-    <b>GoldMod.js</b> - full control over Gold Quest. Does everything for you, except auto-swap. Credit to @qaiik (Github).<br>
     <b>ChestESP.js</b> - see what is in each chest, before the chest is opened. Credit to Schoolcheats.
   </p>
   <h3 align="center">Racing</h3>
