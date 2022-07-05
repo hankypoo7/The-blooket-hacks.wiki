@@ -1,4 +1,4 @@
-Hello, welcome to our Blooket hacks!<br>
+Hello, welcome to our Blooket Hacks!<br>
 If you have an issue, please report it in the Issues page.
 ***
 <div align="center">
@@ -31,22 +31,22 @@ If you have an issue, please report it in the Issues page.
 
   <h3 align="center">Blook Rush</h3>
   <p align="center">
-    <b>SetBlooks.js</b> - set the number of Blooks you have.<br>
-    <b>SetDefense.js</b> - set your defense to a number over four.
+    <b>Set-Blooks.js</b> - set the number of Blooks you have. Credit to @therealgliz.<br>
+    <b>Set-Defense.js</b> - set your defense to a number over four. Credit to @therealgliz.
   </p>
   <h3 align="center">Cafe</h3>
   <p align="center">
-    <b>GetCoins.js</b> - get some money to buy updates. Credit to Schoolcheats.<br>
-    <b>InfineFoodLevel.js</b> - makes the level of food (like you buy in the shop) an infinite number. Credit to Schoolcheats.<br>
-    <b>StockInfiniteFood.js</b> - makes the stock of food infinite. Credit to Schoolcheats.
+    <b>Get-Coins.js</b> - get some money to buy updates. Credit to @therealgliz.<br>
+    <b>Infine-Food-Level.js</b> - makes the level of food (like you buy in the shop) an infinite number. Credit to Schoolcheats.<br>
+    <b>Max-Food-Amount.js</b> - makes the stock of food go to the max. Credit to @therealgliz.
   </p>
   <h3 align="center">Crazy Kingdom</h3>
   <p align="center">
-    <b>ChoiceESP.js</b> - tells you what will happen if you click Yes or No. Credit to Schoolcheats.<br>
-    <b>MaxResources.js</b> - makes the levels of everything 100. Credit to Schoolcheats.<br>
-    <b>RemoveTaxes.js</b> - gets rid of Tax Toucan and the dragon with him. Credit to Schoolcheats.<br>
-    <b>SetGuests.js</b> - set how many blooks you have answered. Credit to Schoolcheats.<br>
-    <b>SkipGuest.js</b> - skip a blook. Credit to Schoolcheats.
+    <b>Choice-Info.js</b> - tells you what will happen if you click Yes or No. Credit to Schoolcheats.<br>
+    <b>Max-Stats.js</b> - makes the levels of everything 100. Credit to @therealgliz.<br>
+    <b>Remove-Taxes.js</b> - gets rid of Tax Toucan and the dragon with him. Credit to Schoolcheats.<br>
+    <b>Set-Guests.js</b> - set how many blooks you have answered. Credit to @therealgliz.<br>
+    <b>Skip-Guest.js</b> - skip a blook. Credit to @therealgliz.
   </p>
   <h3 align="center">Crypto Hack</h3>
   <p align="center">
